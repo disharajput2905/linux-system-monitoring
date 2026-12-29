@@ -17,14 +17,7 @@ The script monitors CPU, RAM, disk utilization, and Nginx service availability. 
 
 ## Technologies Used
 
-- Bash Scripting
-- Linux (Ubuntu)
-- Cron
-- vmstat
-- free
-- df
-- awk
-- systemctl
+Bash Scripting, Linux (Ubuntu), Cron, vmstat, free, df, awk, systemctl
 
 ## Configuration
 
