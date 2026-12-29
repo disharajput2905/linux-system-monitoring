@@ -75,10 +75,6 @@ crontab -l
 
 The script records monitoring results in `system_monitoring.log`, including timestamps, resource usage, and service status.
 
-## Screenshots
-
-Screenshots demonstrating script execution, monitoring results, and cron scheduling are available in the screenshots directory.
-
 ## Learning Outcomes
 
 - Practised Bash scripting and Linux command-line utilities.
